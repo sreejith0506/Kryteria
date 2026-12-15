@@ -16,3 +16,12 @@ target/
 .idea/
 *.iml
 .DS_Store
+# Local user data
+/backend/data/
+
+# Downloaded project archives
+/kryteria-ats-analyzer.zip
+/kryteria-frontend.zip
+
+# Unnecessary root-level npm lockfile
+/package-lock.json
