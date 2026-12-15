@@ -1,0 +1,18 @@
+# Node / React
+node_modules/
+dist/
+.env
+.env.*
+
+# Java / Maven / Spring Boot
+target/
+*.jar
+*.war
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# IDEs & OS
+.vscode/
+.idea/
+*.iml
+.DS_Store
