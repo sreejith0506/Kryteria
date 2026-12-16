@@ -123,6 +123,24 @@ export default function Header({
 
           {/* Right: Health Pulse, Theme Switcher, User Pill */}
           <div className="flex shrink-0 items-center gap-2">
+          
+<a
+  href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fkryteria.vercel.app%2FKryteria-Presentation.pptx"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="inline-flex items-center gap-1.5 rounded-full border border-indigo-300/60 bg-indigo-50 px-3 py-1.5 text-xs font-semibold text-indigo-700 transition hover:bg-indigo-100 dark:border-indigo-400/20 dark:bg-indigo-500/10 dark:text-indigo-300 dark:hover:bg-indigo-500/20"
+>
+  View PPT
+</a>
+
+<a
+  href="/Kryteria-Presentation.pptx"
+  download="Kryteria-Presentation.pptx"
+  className="inline-flex items-center gap-1.5 rounded-full bg-indigo-600 px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-indigo-700"
+>
+  Download
+</a>
+
             <button
               type="button"
               onClick={onRecheckHealth}
